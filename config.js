@@ -5,7 +5,7 @@
   O restante do site não precisa ser alterado.
 */
 window.SALES_CONFIG = {
-  checkoutBasico: "",
-  checkoutCompleto: "",
+  checkoutBasico: "https://pay.wiapy.com/pDL2XxMZ-pD3",
+  checkoutCompleto: "https://pay.wiapy.com/6b0a1886520d49860e90b0e7",
   metaPixelId: ""
 };
